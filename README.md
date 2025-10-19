@@ -3,7 +3,7 @@
 A responsive **React + TypeScript + Vite** application that allows users to explore pricing plans, proceed to checkout, and complete or cancel their purchase.  
 The project demonstrates UI/UX best practices, routing, form validation, and state management using Redux or local persistence.
 
----# Table of Contents
+# Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -14,7 +14,6 @@ The project demonstrates UI/UX best practices, routing, form validation, and sta
 - [Assumptions / Notes](#assumptions--notes)
 - [Deliverables](#deliverables)
 - [Project Structure](#project-structure)
-- [Author](#author)
 
 ---
 
@@ -63,12 +62,14 @@ The app is designed to showcase:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/pricing-checkout-app.git
+git clone https://github.com/Ankush2kaur/pricing-checkout-flow.git
 ```
-
+```bash
 cd pricing-checkout-app
-
+```
+```bash
 npm install
+```
 
 ## Running the Project
 
